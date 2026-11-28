@@ -1,40 +1,12 @@
 {
   "feeds": [
-    {
-      "name": "ぬいぐるみ全般",
-      "url": "https://news.google.com/rss/search?q=ぬいぐるみ+新商品+OR+発売+OR+予約&hl=ja&gl=JP&ceid=JP:ja"
-    },
-    {
-      "name": "ちいかわ",
-      "url": "https://news.google.com/rss/search?q=ちいかわ+グッズ+OR+新商品+OR+限定&hl=ja&gl=JP&ceid=JP:ja"
-    },
-    {
-      "name": "ポケモン",
-      "url": "https://news.google.com/rss/search?q=ポケモン+グッズ+OR+ぬいぐるみ+OR+新商品&hl=ja&gl=JP&ceid=JP:ja"
-    },
-    {
-      "name": "ワンピース",
-      "url": "https://news.google.com/rss/search?q=ワンピース+グッズ+OR+フィギュア+OR+新商品&hl=ja&gl=JP&ceid=JP:ja"
-    },
-    {
-      "name": "サンリオ",
-      "url": "https://news.google.com/rss/search?q=サンリオ+グッズ+OR+ぬいぐるみ+OR+新商品&hl=ja&gl=JP&ceid=JP:ja"
-    },
-    {
-      "name": "キャラクターグッズ全般",
-      "url": "https://news.google.com/rss/search?q=キャラクターグッズ+新作+OR+発売+OR+予約&hl=ja&gl=JP&ceid=JP:ja"
-    },
-    {
-      "name": "カプセルトイ・ガチャ",
-      "url": "https://news.google.com/rss/search?q=ガチャガチャ+新商品+OR+カプセルトイ+新作&hl=ja&gl=JP&ceid=JP:ja"
-    },
-    {
-      "name": "フィギュア",
-      "url": "https://news.google.com/rss/search?q=フィギュア+新作+OR+予約+OR+限定&hl=ja&gl=JP&ceid=JP:ja"
-    },
-    {
-      "name": "限定・受注・再販商品",
-      "url": "https://news.google.com/rss/search?q=キャラクター+限定グッズ+OR+受注販売+OR+再販&hl=ja&gl=JP&ceid=JP:ja"
-    }
+    "https://news.google.com/rss/search?q=ちいかわ+グッズ&hl=ja&gl=JP&ceid=JP:ja",
+    "https://news.google.com/rss/search?q=ポケモン+グッズ&hl=ja&gl=JP&ceid=JP:ja",
+    "https://news.google.com/rss/search?q=ワンピース+グッズ&hl=ja&gl=JP&ceid=JP:ja",
+    "https://news.google.com/rss/search?q=サンリオ+グッズ&hl=ja&gl=JP&ceid=JP:ja",
+    "https://news.google.com/rss/search?q=ぬいぐるみ+新作&hl=ja&gl=JP&ceid=JP:ja",
+    "https://news.google.com/rss/search?q=キャラクターグッズ+新商品&hl=ja&gl=JP&ceid=JP:ja",
+    "https://news.google.com/rss/search?q=フィギュア+新作&hl=ja&gl=JP&ceid=JP:ja",
+    "https://news.google.com/rss/search?q=ガチャガチャ+新商品&hl=ja&gl=JP&ceid=JP:ja"
   ]
 }
